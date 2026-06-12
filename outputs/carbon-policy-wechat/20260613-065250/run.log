@@ -1,0 +1,16 @@
+[2026-06-13T07:02:00+08:00] Initialized run folder via carbon_wechat_tools.py init
+[2026-06-13T07:05:00+08:00] Automated scrape (862658) slow/unfinished; manual verification used for candidates
+[2026-06-13T07:05:00+08:00] FAIL fetch timeout: https://www.miit.gov.cn/
+[2026-06-13T07:05:00+08:00] FAIL fetch timeout: https://www.gov.cn/
+[2026-06-13T07:06:00+08:00] Verified 4 candidates within 72h window; article-01.md generated
+[2026-06-13T07:58:00+08:00] Automated scrape completed (exit 0, ~302s): 8 keyword matches in 72h window
+[2026-06-13T07:58:00+08:00] Scrape FAIL index: https://www.mnr.gov.cn/dt/ywbb/
+[2026-06-13T07:58:00+08:00] Scrape updated candidates.json with 8 entries (incl. gov.cn 美丽中国十五五规划、mee 应对气候变化十五五规划部常务会、EU ETS/ESW 2026)
+[2026-06-13T07:58:00+08:00] Note: article-01 predates scrape; 2026-06-12 MEE/gov.cn items not yet covered in any article
+[2026-06-13T08:15:00+08:00] Generated article-02.md on 双规划 (美丽中国十五五 + 国家应对气候变化十五五)
+[2026-06-13T06:57:54] Exported DOCX: article-01.docx
+[2026-06-13T06:58:06] Exported DOCX: article-01.docx
+[2026-06-13T06:58:10] Exported DOCX: article-01.docx
+[2026-06-13T07:02:34] Exported DOCX: article-02.docx
+[2026-06-13T07:32:11] Exported DOCX: article-01.docx
+[2026-06-13T07:32:11] Exported DOCX: article-02.docx
