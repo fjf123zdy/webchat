@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-06-16T11:57:52",
+  "rule": "Only verified news from the most recent 48 hours may be used.",
+  "candidates": [
+    {
+      "id": 1,
+      "title": "关于开展重点行业节能降碳改造攻坚三年行动的通知",
+      "source": "国家发展改革委",
+      "date": "2026-06-15",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202606/t20260615_1405852.html",
+      "keywords": ["节能降碳", "碳达峰", "二氧化碳"],
+      "verified": true,
+      "evidence": "发改环资〔2026〕698号，聚焦钢铁、电解铝、水泥等9个行业三年改造攻坚；到2028年底节能量1亿吨标准煤以上、减排二氧化碳2亿吨以上。"
+    },
+    {
+      "id": 2,
+      "title": "国家发展改革委有关负责同志就《关于开展重点行业节能降碳改造攻坚三年行动的通知》答记者问",
+      "source": "国家发展改革委",
+      "date": "2026-06-15",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202606/t20260615_1405857.html",
+      "keywords": ["节能降碳", "碳排放", "碳达峰"],
+      "verified": true,
+      "evidence": "披露能效标杆产能占比不足30%、改造任务三方面部署及资金补助20%、差别化电价、碳置换等政策保障。"
+    },
+    {
+      "id": 3,
+      "title": "新能源重卡规模化应用实施方案发布",
+      "source": "交通运输部",
+      "date": "2026-06-15",
+      "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202606/t20260615_4207518.html",
+      "keywords": ["碳达峰", "零碳", "碳排放"],
+      "verified": true,
+      "evidence": "十一部门联合印发方案，2030年新能源重卡渗透率40%、保有量160万辆、建设零碳公路运输通道3万公里。"
+    },
+    {
+      "id": 4,
+      "title": "加快新能源重卡应用 赋能交通绿色低碳转型——部综合规划司负责同志解读《推动新能源重卡规模化应用实施方案》",
+      "source": "交通运输部",
+      "date": "2026-06-15",
+      "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202606/t20260615_4207522.html",
+      "keywords": ["碳达峰", "碳中和", "节能降碳"],
+      "verified": true,
+      "evidence": "交通运输碳排放约占全国10%，重卡约占交通运输40%；部署补能设施、全场景应用等17项任务。"
+    },
+    {
+      "id": 5,
+      "title": "浙江省省长刘捷：高质量完成“双碳”目标任务",
+      "source": "生态环境部（转载中国环境报）",
+      "date": "2026-06-15",
+      "url": "https://www.mee.gov.cn/ywdt/dfnews/202606/t20260615_1159313.shtml",
+      "keywords": ["双碳", "碳达峰", "碳中和"],
+      "verified": true,
+      "evidence": "6月12日浙江双碳推进会，强调转入实战落地，提出碳账户、园区企业转型、新能源重卡等路径。"
+    },
+    {
+      "id": 6,
+      "title": "生态环境部发布2026年“全国低碳日”招贴画",
+      "source": "生态环境部",
+      "date": "2026-06-11",
+      "url": "https://www.mee.gov.cn/ywgz/ydqhbh/wsqtkz/202606/t20260611_1159137.shtml",
+      "keywords": ["低碳", "气候变化"],
+      "verified": true,
+      "excluded_reason": "已超过48小时；且前次运行已撰写相关角度，本次不重复使用。"
+    }
+  ],
+  "selected_for_article": [1, 2, 3, 4, 5]
+}
