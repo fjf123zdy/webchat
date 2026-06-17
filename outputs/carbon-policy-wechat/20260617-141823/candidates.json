@@ -1,0 +1,50 @@
+{
+  "created_at": "2026-06-17T14:18:23",
+  "rule": "Only verified news from the most recent 48 hours may be used.",
+  "candidates": [
+    {
+      "title": "关于开展重点行业节能降碳改造攻坚三年行动的通知(发改环资〔2026〕698号)",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202606/t20260615_1405852.html",
+      "source": "国家发展改革委",
+      "date": "2026-06-15",
+      "keywords_matched": ["碳达峰", "碳中和", "节能降碳", "二氧化碳"],
+      "verified": true,
+      "snippet": "2026年起以钢铁、电解铝、水泥、平板玻璃、炼油、乙烯、合成氨、甲醇、煤电等9个行业为重点，利用3年时间全面实施节能降碳改造；附件为三年行动计划。"
+    },
+    {
+      "title": "国家发展改革委有关负责同志就《关于开展重点行业节能降碳改造攻坚三年行动的通知》答记者问",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202606/t20260615_1405857.html",
+      "source": "国家发展改革委",
+      "date": "2026-06-15",
+      "keywords_matched": ["碳达峰", "节能降碳", "二氧化碳", "碳排放"],
+      "verified": true,
+      "snippet": "到2028年底标杆产能比例平均提高20个百分点、煤电力争15个百分点，基准以下产能基本清零；节能量1亿吨标准煤以上、减排二氧化碳2亿吨以上；中央投资按核定总投资20%补助，碳置换与碳市场激励等。"
+    },
+    {
+      "title": "生态环境部发布2026年“全国低碳日”主题宣传片",
+      "url": "https://www.mee.gov.cn/ywgz/ydqhbh/wsqtkz/202606/t20260616_1159463.shtml",
+      "source": "生态环境部",
+      "date": "2026-06-16",
+      "keywords_matched": ["低碳", "气候变化", "绿色转型"],
+      "verified": true,
+      "snippet": "6月17日全国低碳日主场活动在广西南宁举办，主题“绿色转型 全民同行”，主题宣传片正式发布。"
+    }
+  ],
+  "rejected": [
+    {
+      "title": "生态环境部发布2026年“全国低碳日”招贴画",
+      "url": "https://www.mee.gov.cn/ywgz/ydqhbh/wsqtkz/202606/t20260611_1159137.shtml",
+      "reason": "发布日期2026-06-11，超出48小时窗口；且上一期文章已深度解读"
+    },
+    {
+      "title": "工业和信息化部转载节能降碳改造攻坚通知",
+      "url": "https://wap.miit.gov.cn/jgsj/jns/nyjy/art/2026/art_ef3308cbbc4f4172bea931714d0b5c80.html",
+      "reason": "页面抓取超时，未二次核验；内容与发改委原文重复，不单独引用"
+    }
+  ],
+  "selected_for_article": [
+    "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202606/t20260615_1405852.html",
+    "https://www.ndrc.gov.cn/xxgk/jd/jd/202606/t20260615_1405857.html",
+    "https://www.mee.gov.cn/ywgz/ydqhbh/wsqtkz/202606/t20260616_1159463.shtml"
+  ]
+}
