@@ -5,3 +5,7 @@ scripts/wechat.local.env
 !.env.example
 *.pem
 *.key
+
+# Python
+__pycache__/
+*.py[cod]
