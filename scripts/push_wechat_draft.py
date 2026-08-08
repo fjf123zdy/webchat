@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """Push a Markdown WeChat article into the Official Account draft box.
 
-Credentials must come from environment variables (never commit secrets):
-  WECHAT_APPID
-  WECHAT_APPSECRET
+Credentials load order:
+  1) process environment (WECHAT_APPID / WECHAT_APPSECRET)
+  2) local file scripts/wechat.local.env (gitignored)
 
 Optional:
   WECHAT_AUTHOR   (default: Carbon Path Observer)
-  ARTICLE_MD      (default: latest outputs/.../article-01.md)
 """
 
 from __future__ import annotations
@@ -27,11 +26,28 @@ from PIL import Image, ImageDraw, ImageFont
 
 
 API_BASE = "https://api.weixin.qq.com/cgi-bin"
+SCRIPT_DIR = Path(__file__).resolve().parent
+LOCAL_ENV_FILE = SCRIPT_DIR / "wechat.local.env"
 
 
 def die(msg: str, code: int = 1) -> None:
     print(msg, file=sys.stderr)
     raise SystemExit(code)
+
+
+def load_local_env(path: Path = LOCAL_ENV_FILE) -> None:
+    """Load KEY=VALUE pairs into os.environ if the key is not already set."""
+    if not path.is_file():
+        return
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        key = key.strip()
+        value = value.strip().strip("'").strip('"')
+        if key and key not in os.environ:
+            os.environ[key] = value
 
 
 def api_get(path: str, params: dict[str, str]) -> dict:
@@ -201,11 +217,15 @@ def main() -> None:
     parser.add_argument("--md", help="Path to article markdown")
     args = parser.parse_args()
 
+    load_local_env()
     appid = os.environ.get("WECHAT_APPID", "").strip()
     secret = os.environ.get("WECHAT_APPSECRET", "").strip()
     author = os.environ.get("WECHAT_AUTHOR", "Carbon Path Observer").strip()
     if not appid or not secret:
-        die("Set WECHAT_APPID and WECHAT_APPSECRET in the environment.")
+        die(
+            "Missing credentials. Set WECHAT_APPID/WECHAT_APPSECRET, "
+            f"or create {LOCAL_ENV_FILE}."
+        )
 
     md_path = Path(args.md) if args.md else latest_article()
     md_text = md_path.read_text(encoding="utf-8")
