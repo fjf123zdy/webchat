@@ -1,0 +1,78 @@
+{
+  "created_at": "2026-08-08T15:29:01",
+  "window_hours": 48,
+  "window_start_utc": "2026-08-06T15:29:01Z",
+  "window_end_utc": "2026-08-08T15:29:01Z",
+  "rule": "Only verified news from the most recent 48 hours may be used.",
+  "candidates": [
+    {
+      "url": "https://unfccc.int/news/new-global-climate-action-agenda-work-programme-and-structure-to-operationalize-five-year-vision",
+      "title": "New Global Climate Action Agenda Work Programme and structure to operationalize five-year vision",
+      "date": "2026-08-06",
+      "source": "UNFCCC",
+      "kw_in_title": true,
+      "keywords_matched": ["climate", "Climate Action"],
+      "status": "selected",
+      "snippet": "UN Climate Change News, 6 August 2026 – The Climate High-Level Champions and the Marrakech Partnership for Global Climate Action have today launched their annual Work Programme... As the first year under the Global Climate Action Agenda’s new five-year vision, the focus is on turning existing commitments into real-world results... partners will build on strong recent progress, and work towards 30 shared objectives, advancing 120 practical plans..."
+    },
+    {
+      "url": "https://unfccc.int/news/safeguarding-life-through-living-knowledge-systems",
+      "title": "Safeguarding life through living knowledge systems",
+      "date": "2026-08-07",
+      "source": "UNFCCC",
+      "kw_in_title": false,
+      "keywords_in_body": ["climate change", "climate resilience", "climate action"],
+      "status": "selected",
+      "note": "Title lacks explicit trigger keyword; body repeatedly covers climate change impacts, resilience and UNFCCC/LCIPP climate policy integration. Included as verified UN Climate Change official article within 48h.",
+      "snippet": "UN Climate Change News, 7 August 2026 – As climate change intensifies, the world needs solutions that are effective, equitable and enduring... The Local Communities and Indigenous Peoples Platform (LCIPP) provides a dedicated space under the UNFCCC process..."
+    },
+    {
+      "url": "https://international-partnerships.ec.europa.eu/news-and-events/news/scaling-green-transition-southern-africa-under-global-gateway-climate-fund-managers-reaches-first-2026-08-06_en",
+      "title": "Scaling up green transition in Southern Africa under Global Gateway: Climate Fund Managers reaches first close of SA-H2 Fund at ZAR 3 billion",
+      "date": "2026-08-06",
+      "source": "European Commission (DG INTPA)",
+      "kw_in_title": true,
+      "keywords_matched": ["Climate", "green transition"],
+      "keywords_in_body": ["climate change mitigation", "net zero", "decarbonisation"],
+      "status": "selected",
+      "snippet": "Cape Town, 6 August 2026: Climate Fund Managers... announced the first close of SA-H2 Fund... with ZAR 3.0 billion (~USD 182 million) commitments. SA-H2 invests in large-scale energy transition projects across the green hydrogen value chain... Commitments were secured from... the European Commission via its Global Gateway strategy..."
+    },
+    {
+      "url": "https://www.ipcc.ch/2026/08/03/leading-scientists-gather-in-india-for-final-meeting-to-work-on-the-special-report-on-climate-change-and-cities/",
+      "title": "Leading scientists gather in India for final meeting to work on the Special Report on Climate Change and Cities",
+      "date": "2026-08-03",
+      "source": "IPCC",
+      "kw_in_title": true,
+      "status": "excluded_outside_48h",
+      "reason": "Published 2026-08-03; meeting runs 3–7 Aug but page publish/update date is outside the 48-hour window."
+    },
+    {
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202607/t20260727_1162839.html",
+      "title": "关于公开征求《全国碳排放权交易市场2025、2026年度发电行业以及2026年度钢铁、水泥、铝冶炼行业配额总量和分配方案（征求意见稿）》意见的通知",
+      "date": "2026-07-27",
+      "source": "生态环境部",
+      "kw_in_title": true,
+      "status": "excluded_outside_48h",
+      "reason": "PubDate 2026-07-27; consultation deadline 2026-08-05 already passed; no new official follow-up page found within 48h."
+    },
+    {
+      "url": "https://www.gov.cn/lianbo/202607/content_7076980.htm",
+      "title": "多部门联合发布《国家应对气候变化“十五五”规划》",
+      "date": "2026-07-29",
+      "source": "中国政府网/新华社",
+      "kw_in_title": true,
+      "status": "excluded_outside_48h",
+      "reason": "Published 2026-07-29, outside 48-hour window."
+    },
+    {
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202608/t20260807_1163727.shtml",
+      "title": "生态环境部关于统计督察整改情况的报告",
+      "date": "2026-08-07",
+      "source": "生态环境部",
+      "kw_in_title": false,
+      "status": "excluded_no_trigger_keyword",
+      "reason": "Within 48h but title/topic is statistical inspection rectification, not carbon/climate trigger keywords."
+    }
+  ],
+  "domestic_scan_note": "Checked mee.gov.cn, ndrc.gov.cn, miit.gov.cn, mot.gov.cn, mnr.gov.cn, gov.cn within window; no new domestic carbon-policy items with verified publish dates inside 48 hours qualified for inclusion."
+}
