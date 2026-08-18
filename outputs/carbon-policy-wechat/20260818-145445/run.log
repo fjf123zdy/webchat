@@ -6,3 +6,4 @@
 [2026-08-18T15:06:00Z] nearest out-of-window carbon-rich items: MEE Aug13 SCIO briefing; IPCC Aug11/13 methodology reports; UNFCCC Colombia BTR2 Aug10; EC CINEA heat/drought Aug13
 [2026-08-18T15:07:00Z] RESULT: no qualified news in last 48 hours — no WeChat article generated (no article-01.md / article-01.docx)
 [2026-08-18T15:07:10Z] compared against previous angles in 20260808 memory and 20260613 folder to avoid reuse; moot because no article drafted
+[2026-08-18T15:08:00Z] removed init template article-01.md (no qualified news; do not ship empty draft)
