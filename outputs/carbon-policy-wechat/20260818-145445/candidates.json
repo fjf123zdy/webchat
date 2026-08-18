@@ -1,0 +1,134 @@
+{
+  "created_at": "2026-08-18T14:54:45Z",
+  "window_hours": 48,
+  "window_start": "2026-08-16T14:54:45Z",
+  "window_end": "2026-08-18T14:54:45Z",
+  "qualified_for_article": [],
+  "candidates": [
+    {
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202608/t20260817_1164120.shtml",
+      "title": "生态环境部党组书记孙金龙、部长黄润秋在《人民日报》发表署名文章《加快建设人与自然和谐共生的美丽中国》",
+      "date": "2026-08-17",
+      "source": "生态环境部",
+      "kw_in_title": false,
+      "within_48h": true,
+      "verified": false,
+      "exclude_reason": "标题不含触发关键词（双碳/温室气体/碳达峰/碳中和/碳足迹/气候变化/零碳等）；正文涉及绿色低碳转型与美丽中国建设成效考核，但按技能要求不予采用",
+      "snippet": "《考核办法》坚持生态优先、绿色发展……有利于推动各地自觉把经济活动、人的行为限制在资源环境能够承受的限度内，在绿色低碳转型中推动经济实现质的有效提升和量的合理增长。"
+    },
+    {
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202608/t20260816_1164077.shtml",
+      "title": "生态环境部部长黄润秋赴浙江调研生态环境保护工作",
+      "date": "2026-08-16",
+      "source": "生态环境部",
+      "kw_in_title": false,
+      "within_48h": true,
+      "verified": false,
+      "exclude_reason": "标题不含触发关键词；正文明确写到核电与碳达峰碳中和，但标题未命中关键词，按技能要求排除",
+      "snippet": "积极安全有序发展核电是构建清洁低碳、安全高效能源体系，推动实现碳达峰碳中和的重要举措。黄润秋来到位于台州市的三门核电厂……"
+    },
+    {
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202608/t20260816_1164072.shtml",
+      "title": "生态环境部召开长三角美丽中国先行区建设工作推进会",
+      "date": "2026-08-15",
+      "source": "生态环境部",
+      "kw_in_title": false,
+      "within_48h": false,
+      "verified": false,
+      "exclude_reason": "页面标注日期为2026-08-15，超出48小时窗口；标题无触发关键词（正文有全面绿色低碳转型表述）",
+      "snippet": "要紧扣高质量导向，协同推动产业、能源、交通运输结构优化调整，在推动全面绿色低碳转型上走在前列。"
+    },
+    {
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202608/t20260816_1164071.shtml",
+      "title": "生态环境部一周要闻（8.9—8.15）",
+      "date": "2026-08-16",
+      "source": "生态环境部",
+      "kw_in_title": false,
+      "within_48h": true,
+      "verified": false,
+      "exclude_reason": "标题无触发关键词；内容为上周要闻汇编，非新的涉碳政策原文",
+      "snippet": "生态环境部出席国新办“开局起步‘十五五’”系列主题新闻发布会……长三角美丽中国先行区……全国生态日……"
+    },
+    {
+      "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202608/t20260817_1407042.html",
+      "title": "关于印发《石油天然气发展“十五五”规划》的通知",
+      "date": "2026-08-17",
+      "source": "国家发展改革委/国家能源局",
+      "kw_in_title": false,
+      "within_48h": true,
+      "verified": false,
+      "exclude_reason": "标题无触发关键词；附件PDF下载受限（403/截断），无法核验正文涉碳表述与文号数据",
+      "snippet": "依据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》和《新型能源体系建设“十五五”规划》总体要求，为加快推进石油天然气行业高质量发展和高水平安全，我们制定了《石油天然气发展“十五五”规划》。发改能源〔2026〕1055号。"
+    },
+    {
+      "url": "https://www.ipcc.ch/2026/08/13/prslcfsod/",
+      "title": "IPCC invites government representatives and experts to review the second draft of the 2027 Methodology Report on Short-Lived Climate Forcers",
+      "date": "2026-08-13",
+      "source": "IPCC",
+      "kw_in_title": false,
+      "within_48h": false,
+      "verified": false,
+      "exclude_reason": "发布日期2026-08-13，超出48小时窗口；标题含Climate Forcers但未命中climate change等完整触发词",
+      "snippet": "GENEVA, Aug 13 – The Intergovernmental Panel on Climate Change (IPCC) has opened registration for experts to serve as Expert Reviewers of the Second-Order Draft (SOD) of the 2027 Methodology Report on Inventories for Short-Lived Climate Forcers (SLCF)..."
+    },
+    {
+      "url": "https://www.ipcc.ch/2026/08/11/prtficdrlam2/",
+      "title": "Authors of IPCC’s 2027 Methodology Report on Carbon Dioxide Removal Technologies, Carbon Capture, Utilization, and Storage gather in Mexico City to advance the report’s draft",
+      "date": "2026-08-11",
+      "source": "IPCC",
+      "kw_in_title": false,
+      "within_48h": false,
+      "verified": false,
+      "exclude_reason": "发布日期2026-08-11（会议11–14日），超出48小时窗口；标题有Carbon Dioxide但未命中carbon peak/carbon neutrality/carbon footprint等触发词",
+      "snippet": "GENEVA, Aug 11 – More than 120 IPCC authors are meeting in Mexico City, Mexico, from 11 to 14 August to advance the First Order Draft of the 2027 Methodology Report on Carbon Dioxide Removal Technologies, Carbon Capture, Utilization, and Storage (CDR-CCUS)."
+    },
+    {
+      "url": "https://unfccc.int/news/colombia-becomes-first-country-to-submit-its-second-biennial-transparency-report",
+      "title": "Colombia becomes first country to submit its second Biennial Transparency Report",
+      "date": "2026-08-10",
+      "source": "UNFCCC",
+      "kw_in_title": false,
+      "within_48h": false,
+      "verified": false,
+      "exclude_reason": "发布日期2026-08-10，超出48小时窗口；标题无触发关键词（正文含greenhouse gas inventory）",
+      "snippet": "UN Climate Change News, 10 August 2026 – Colombia has become the first country to submit its second Biennial Transparency Report (BTR2) under the Paris Agreement’s Enhanced Transparency Framework (ETF)..."
+    },
+    {
+      "url": "https://cinea.ec.europa.eu/news-events/news/confronting-extreme-heat-drought-and-wildfires-how-eu-funded-research-helping-europe-respond-and-2026-08-13_en",
+      "title": "Confronting extreme heat, drought and wildfires: How EU-funded research is helping Europe to respond and adapt",
+      "date": "2026-08-13",
+      "source": "European Commission / CINEA (via climate.ec.europa.eu listing)",
+      "kw_in_title": false,
+      "within_48h": false,
+      "verified": false,
+      "exclude_reason": "列表页标注13 August 2026，超出48小时；标题无climate change等触发词（摘要提及climate change）",
+      "snippet": "With climate change, Europe is getting warmer and heatwaves are becoming more frequent and intense."
+    },
+    {
+      "url": "https://www.mee.gov.cn/ywdt/zbft/202608/t20260813_1164026.shtml",
+      "title": "全文实录｜生态环境部出席国新办“开局起步‘十五五’”系列主题新闻发布会并答记者问",
+      "date": "2026-08-13",
+      "source": "生态环境部",
+      "kw_in_title": false,
+      "within_48h": false,
+      "verified": false,
+      "exclude_reason": "发布日期2026-08-13，超出48小时窗口；标题无触发关键词（实录正文大量涉及碳达峰碳中和、碳市场、气候变化）",
+      "snippet": "“十五五”是实现碳达峰的决胜期……实施碳排放总量和强度双控……加强非二氧化碳温室气体管控……"
+    }
+  ],
+  "sources_checked": [
+    "https://mee.gov.cn/",
+    "https://www.ndrc.gov.cn/",
+    "https://www.miit.gov.cn/",
+    "https://www.mnr.gov.cn/ (DNS failure)",
+    "https://www.mot.gov.cn/ (404 on listing path)",
+    "https://www.gov.cn/",
+    "https://www.ipcc.ch/",
+    "https://unfccc.int/ (news listing returned truncated/empty HTML)",
+    "https://commission.europa.eu/ / https://climate.ec.europa.eu/"
+  ],
+  "previous_article_angles_avoided": [
+    "20260808: UNFCCC Global Climate Action Agenda / Indigenous knowledge / EC SA-H2 Fund",
+    "20260613: 全国低碳日海报+波恩+欧盟沿海；美丽中国/应对气候变化双规划"
+  ]
+}
