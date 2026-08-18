@@ -1,0 +1,8 @@
+[2026-08-18T14:54:45Z] init folder outputs/carbon-policy-wechat/20260818-145445
+[2026-08-18T14:55:00Z] note: use python3 (python not on PATH)
+[2026-08-18T14:56:00Z] scanned MEE/NDRC/MIIT/gov.cn/IPCC/UNFCCC/EU climate listings for 48h window 2026-08-16T14:54Z .. 2026-08-18T14:54Z
+[2026-08-18T14:58:00Z] mnr.gov.cn DNS resolution failed; mot.gov.cn listing 404; unfccc.int/news returned empty/truncated page
+[2026-08-18T15:05:00Z] candidates within calendar Aug16-18 found but all fail title keyword rule or date rule; see candidates.json
+[2026-08-18T15:06:00Z] nearest out-of-window carbon-rich items: MEE Aug13 SCIO briefing; IPCC Aug11/13 methodology reports; UNFCCC Colombia BTR2 Aug10; EC CINEA heat/drought Aug13
+[2026-08-18T15:07:00Z] RESULT: no qualified news in last 48 hours — no WeChat article generated (no article-01.md / article-01.docx)
+[2026-08-18T15:07:10Z] compared against previous angles in 20260808 memory and 20260613 folder to avoid reuse; moot because no article drafted
