@@ -1,0 +1,86 @@
+{
+  "run_id": "20260820-083212",
+  "window_utc": {
+    "start": "2026-08-18T08:32:00Z",
+    "end": "2026-08-20T08:35:00Z",
+    "note": "Most recent 48 hours from run time"
+  },
+  "qualified_count": 0,
+  "candidates": [
+    {
+      "title": "生态环境部部长黄润秋视频出席第十二次金砖国家环境部长会议",
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202608/t20260820_1164285.shtml",
+      "source": "生态环境部",
+      "published": "2026-08-20",
+      "within_48h": true,
+      "title_keyword_hit": false,
+      "body_keyword_hit": true,
+      "body_evidence": "深度参与全球环境和气候治理；建设性参与全球气候谈判；联合国气候变化大会；全球环境和气候治理体系；绿色低碳转型",
+      "status": "excluded",
+      "reason": "标题未命中触发词（双碳/温室气体/碳达峰/碳中和/碳足迹/气候变化/零碳及其英文对应词）；仅正文涉碳表述不足以为合格稿"
+    },
+    {
+      "title": "生态环境部党组书记孙金龙、部长黄润秋在《人民日报》发表署名文章《加快建设人与自然和谐共生的美丽中国》",
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202608/t20260817_1164120.shtml",
+      "source": "生态环境部",
+      "published": "2026-08-17",
+      "within_48h": false,
+      "title_keyword_hit": false,
+      "status": "excluded",
+      "reason": "发布日期超出近48小时窗口；标题亦未命中触发词"
+    },
+    {
+      "title": "IPCC invites government representatives and experts to review the second draft of the 2027 Methodology Report on Short-Lived Climate Forcers",
+      "url": "https://www.ipcc.ch/2026/08/13/prslcfsod/",
+      "source": "IPCC",
+      "published": "2026-08-13",
+      "within_48h": false,
+      "title_keyword_hit": true,
+      "status": "excluded",
+      "reason": "发布日期2026-08-13，已超出近48小时窗口"
+    },
+    {
+      "title": "Confronting extreme heat, drought and wildfires: How EU-funded research is helping Europe to respond and adapt",
+      "url": "https://cinea.ec.europa.eu/news-events/news/confronting-extreme-heat-drought-and-wildfires-how-eu-funded-research-is-helping-europe-respond-and-adapt_en",
+      "source": "European Commission / CINEA (via climate.ec.europa.eu news list)",
+      "published": "2026-08-13",
+      "within_48h": false,
+      "title_keyword_hit": false,
+      "status": "excluded",
+      "reason": "日期超出窗口；标题未命中触发词"
+    },
+    {
+      "title": "关于公开征求《温室气体自愿减排项目方法学 更新造林碳汇（征求意见稿）》等3项方法学意见的函",
+      "url": "https://www.mee.gov.cn/ywgz/ydqhbh/ (listed on MEE climate section index)",
+      "source": "生态环境部",
+      "published": "2026-08-13",
+      "within_48h": false,
+      "title_keyword_hit": true,
+      "status": "excluded",
+      "reason": "发布日期超出近48小时窗口"
+    },
+    {
+      "title": "恩施大峡谷，用20年走通“零碳”之路",
+      "url": "http://www.eco.gov.cn/news_info/66408.html",
+      "source": "生态中国网（非目标官方源清单）",
+      "published": "2026-08-19",
+      "within_48h": true,
+      "title_keyword_hit": true,
+      "status": "excluded",
+      "reason": "来源不在技能规定的官方目标站点清单（mee/ndrc/miit/mnr/mot/gov.cn/ipcc/unfccc/EU Commission）"
+    }
+  ],
+  "sources_checked": [
+    "https://www.mee.gov.cn/ywdt/hjywnews/",
+    "https://www.mee.gov.cn/ywgz/ydqhbh/",
+    "https://www.ndrc.gov.cn/xwdt/xwfb/",
+    "https://www.ndrc.gov.cn/fggz/hjyzy/tdftzh/",
+    "https://www.miit.gov.cn/xwfb/szyw/",
+    "https://www.gov.cn/zhengce/zuixin/",
+    "https://www.ipcc.ch/news/",
+    "https://climate.ec.europa.eu/news-your-voice/news_en",
+    "https://unfccc.int/news (HTML empty/truncated in this environment)",
+    "https://www.mnr.gov.cn/dt/ywbb/ (unreachable)",
+    "https://www.mot.gov.cn/jiaotongyaowen/ (404)"
+  ]
+}
