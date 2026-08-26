@@ -1,0 +1,7 @@
+[2026-08-26T13:26:56Z] init folder 20260826-132656
+[2026-08-26T13:28:00Z] checked MEE/NDRC/gov/MIIT/MOT/IPCC/UNFCCC/EU Climate Action listings
+[2026-08-26T13:30:00Z] within 48h: MEE 部常务会议(8/24) body has 碳达峰/温室气体/碳市场配额方案 but title lacks trigger keyword — exclude
+[2026-08-26T13:30:10Z] within 48h: MEE 部务会议(8/24), NDRC 六网协同(8/25)/计划执行(8/26)/中阿投资(8/26) — no title keywords
+[2026-08-26T13:30:20Z] within 48h but excluded: EC TAXUD CBAM verifier guidance(8/24) — title lacks required EN trigger phrases; host not commission.europa.eu primary
+[2026-08-26T13:30:30Z] out of window: IPCC SLCF SOD(8/13), IPCC CDR LAM(8/11), MEE 温室气体方法学征求意见(8/13), EU climate news(8/13)
+[2026-08-26T13:31:00Z] RESULT: no qualified article; deleted placeholder article-01.md; no DOCX export
