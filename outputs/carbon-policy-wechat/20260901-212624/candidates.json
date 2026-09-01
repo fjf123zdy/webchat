@@ -1,0 +1,83 @@
+{
+  "created_at": "2026-09-01T21:30:23",
+  "rule": "Only verified news from the most recent 48 hours may be used.",
+  "window": {
+    "start": "2026-08-30T21:26:00",
+    "end": "2026-09-01T21:26:00",
+    "note": "48h before run"
+  },
+  "candidates": [
+    {
+      "title": "第七次中新气候变化部长级对话成功召开",
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202608/t20260830_1164684.shtml",
+      "source": "生态环境部",
+      "published_at": "2026-08-30 21:12:00",
+      "keywords_in_title": [
+        "气候变化"
+      ],
+      "verified": true,
+      "within_48h": true,
+      "evidence_snippet": "应新西兰气候变化部邀请，生态环境部部长黄润秋于2026年8月28日至29日率团访问新西兰，与新西兰气候变化部部长沃兹共同召开第七次中新气候变化部长级对话。……双方通过了第七次中新气候变化部长级对话会议纪要，商定建立司局级对话机制，同意就进一步落实政府间气候变化合作文件定期开展沟通交流。沃兹……表示愿与中方在碳市场建设、适应气候变化、甲烷排放控制、电动汽车等领域加强务实合作。",
+      "selected_for_article": true
+    },
+    {
+      "title": "生态环境部一周要闻（8.23—8.29）",
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202608/t20260830_1164681.shtml",
+      "source": "生态环境部",
+      "published_at": "2026-08-30 08:17:00",
+      "keywords_in_title": [],
+      "verified": true,
+      "within_48h": true,
+      "excluded_reason": "标题未命中触发词；正文提及中澳气候变化对话、碳排放权交易市场配额方案，但按标题规则不作为撰稿主源",
+      "selected_for_article": false
+    },
+    {
+      "title": "第十次中澳气候变化部长级对话成功召开",
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202608/t20260827_1164596.shtml",
+      "source": "生态环境部",
+      "published_at": "2026-08-27 21:05:00",
+      "keywords_in_title": [
+        "气候变化"
+      ],
+      "verified": true,
+      "within_48h": false,
+      "excluded_reason": "发布于2026-08-27，超出近48小时窗口",
+      "selected_for_article": false
+    },
+    {
+      "title": "【本周“发展改革热点，我知道”（8月24日至8月28日）】",
+      "url": "https://www.ndrc.gov.cn/fggz/202608/t20260831_1407309.html",
+      "source": "国家发展改革委",
+      "published_at": "2026-08-31 10:27:28",
+      "keywords_in_title": [],
+      "verified": true,
+      "within_48h": true,
+      "excluded_reason": "标题无触发词",
+      "selected_for_article": false
+    },
+    {
+      "title": "EU countries submit draft plans on restoring nature",
+      "url": "https://environment.ec.europa.eu/news/eu-countries-submit-draft-plans-restoring-nature-2026-09-01_en",
+      "source": "European Commission - Environment",
+      "published_at": "2026-09-01",
+      "keywords_in_title": [],
+      "verified": true,
+      "within_48h": true,
+      "excluded_reason": "标题未命中 climate change / carbon / net zero 等触发词；属自然恢复计划，非直接涉碳政策主线",
+      "selected_for_article": false
+    }
+  ],
+  "sources_checked": [
+    "https://www.mee.gov.cn/",
+    "https://www.ndrc.gov.cn/",
+    "https://www.miit.gov.cn/",
+    "https://www.mot.gov.cn/",
+    "https://www.mnr.gov.cn/ (DNS/connect failed)",
+    "https://www.gov.cn/",
+    "https://www.ipcc.ch/news/",
+    "https://unfccc.int/news (empty/truncated)",
+    "https://climate.ec.europa.eu/news-your-voice/news_en",
+    "https://commission.europa.eu/news_en",
+    "https://environment.ec.europa.eu/news_en"
+  ]
+}
