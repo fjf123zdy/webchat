@@ -1,0 +1,13 @@
+[2026-09-01T21:26:24] Initialized run folder.
+[2026-09-01T21:30:25] Exported DOCX: article-01.docx
+[2026-09-01T21:30:25] Verified MEE article 第七次中新气候变化部长级对话成功召开 (2026-08-30) — qualified.
+[2026-09-01T21:30:25] Excluded MEE一周要闻 (title lacks trigger keywords).
+[2026-09-01T21:30:25] Excluded 第十次中澳气候变化部长级对话 (2026-08-27 out of 48h).
+[2026-09-01T21:30:25] Excluded NDRC weekly hotspot (no title keywords).
+[2026-09-01T21:30:25] Excluded EU nature restoration plans (no climate/carbon title keywords).
+[2026-09-01T21:30:25] mnr.gov.cn unreachable; unfccc.int/news returned empty/truncated HTML.
+[2026-09-01T21:30:25] Drafted article-01.md (~1500 Chinese chars) and exported docx.
+[2026-09-01T21:30:48] Exported DOCX: article-01.docx
+[2026-09-01T21:31:38] Exported DOCX: article-01.docx
+
+[2026-09-01T21:32:04+00:00] Article check+export OK; Chinese chars ~1490; ready for commit.
