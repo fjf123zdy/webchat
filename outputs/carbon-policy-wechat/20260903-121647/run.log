@@ -1,0 +1,13 @@
+[2026-09-03T12:16:47] Initialized run folder.
+[2026-09-03T12:12:36] 48h window (UTC): 2026-09-01T12:12Z .. 2026-09-03T12:12Z.
+[2026-09-03T12:13:00] Checked MEE/NDRC/gov.cn/MIIT/MOT/MNR/UNFCCC/IPCC/EU Climate/EU Environment.
+[2026-09-03T12:14:00] MNR DNS/fetch fail; MOT 404; UNFCCC news empty/truncated.
+[2026-09-03T12:14:30] EXCLUDE: MEE 中新气候变化部长级对话 (2026-08-30) — out of 48h; used in prior article.
+[2026-09-03T12:14:40] EXCLUDE: MEE 基层监测骨干培训班 (2026-09-01) — no title trigger keyword.
+[2026-09-03T12:14:50] EXCLUDE: EU nature restoration draft plans (2026-09-01) — title lacks climate/carbon keywords.
+[2026-09-03T12:15:00] EXCLUDE: IPCC SLCF SOD review invite (2026-08-13) — out of window.
+[2026-09-03T12:15:30] SELECT: MEE 国环规气候〔2026〕1号 全国碳市场配额总量和分配方案正式印发 (生成日期2026-09-02；成文2026-09-01；分类应对气候变化；附件PDF已下载核验).
+[2026-09-03T12:17:30] Drafted article-01.md (~1514汉字); angle=国内碳市场配额规则落地/履约实操，区别于上一篇中新双边气候对话.
+[2026-09-03T12:18:09] check-article OK; Exported DOCX: article-01.docx
+[2026-09-03T12:18:40] Run complete with article generated.
+[2026-09-03T12:18:58] Exported DOCX: article-01.docx

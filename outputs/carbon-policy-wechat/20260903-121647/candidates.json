@@ -1,0 +1,70 @@
+{
+  "created_at": "2026-09-03T12:16:47",
+  "window_utc": {
+    "start": "2026-09-01T12:12:00Z",
+    "end": "2026-09-03T12:12:00Z"
+  },
+  "rule": "Only verified news from the most recent 48 hours may be used.",
+  "candidates": [
+    {
+      "title": "关于印发《全国碳排放权交易市场2025、2026年度发电行业以及2026年度钢铁、水泥、铝冶炼行业配额总量和分配方案》的通知",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202609/t20260903_1165029.html",
+      "source": "生态环境部",
+      "published_or_updated": "2026-09-02",
+      "document_date": "2026-09-01",
+      "doc_number": "国环规气候〔2026〕1号",
+      "classification": "应对气候变化",
+      "attachment": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202609/W020260903551498752549.pdf",
+      "trigger_note": "页面分类为“应对气候变化”，文号含“气候”；正文与附件开宗明义指向控制温室气体排放、服务碳达峰碳中和。标题为全国碳排放权交易市场配额方案（正式挂网），属此前多次监测等待的核心碳市场政策文件。",
+      "status": "selected",
+      "evidence_snippet": "我部制定了《全国碳排放权交易市场2025、2026年度发电行业以及2026年度钢铁、水泥、铝冶炼行业配额总量和分配方案》，现印发给你们……生态环境部 2026年9月1日；生成日期2026-09-02；文号国环规气候〔2026〕1号；分类应对气候变化。"
+    },
+    {
+      "title": "第七次中新气候变化部长级对话成功召开",
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202608/t20260830_1164684.shtml",
+      "source": "生态环境部",
+      "published_or_updated": "2026-08-30",
+      "status": "excluded",
+      "reason": "标题含“气候变化”，但发布日期2026-08-30，超出本次48小时窗口；且上一篇成稿已使用中新对话角度。"
+    },
+    {
+      "title": "生态环境部举办2026年基层生态环境监测骨干高级培训班",
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202609/t20260901_1164898.shtml",
+      "source": "生态环境部",
+      "published_or_updated": "2026-09-01",
+      "status": "excluded",
+      "reason": "在窗口内，但标题无触发关键词。"
+    },
+    {
+      "title": "EU countries submit draft plans on restoring nature",
+      "url": "https://environment.ec.europa.eu/news/eu-countries-submit-draft-plans-restoring-nature-2026-09-01_en",
+      "source": "European Commission (Environment)",
+      "published_or_updated": "2026-09-01",
+      "status": "excluded",
+      "reason": "在窗口内，正文提及climate change协同，但标题无climate change/carbon/net zero等触发词；且非Climate Action栏目主稿。"
+    },
+    {
+      "title": "IPCC invites review of Second Order Draft of 2027 Methodology Report on Short-Lived Climate Forcers",
+      "url": "https://www.ipcc.ch/2026/08/13/pr-slcf-sod/",
+      "source": "IPCC",
+      "published_or_updated": "2026-08-13",
+      "status": "excluded",
+      "reason": "发布时间2026-08-13，远超48小时窗口。"
+    }
+  ],
+  "sources_checked": [
+    "https://www.mee.gov.cn/",
+    "https://www.mee.gov.cn/ywdt/hjywnews/",
+    "https://www.mee.gov.cn/ywgz/ydqhbh/wsqtkz/",
+    "https://www.ndrc.gov.cn/xwdt/tzgg/",
+    "https://www.ndrc.gov.cn/fggz/hjyzy/tdftzh/",
+    "https://www.gov.cn/zhengce/zuixin/",
+    "https://www.miit.gov.cn/",
+    "https://www.mnr.gov.cn/dt/ywbb/ (DNS/fetch fail)",
+    "https://www.mot.gov.cn/jiaotongyaowen/ (404)",
+    "https://unfccc.int/news (empty/truncated)",
+    "https://www.ipcc.ch/news/",
+    "https://climate.ec.europa.eu/news-your-voice/news_en",
+    "https://environment.ec.europa.eu/news/eu-countries-submit-draft-plans-restoring-nature-2026-09-01_en"
+  ]
+}
