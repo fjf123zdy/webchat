@@ -43,7 +43,7 @@ Use Chinese and English variants when searching titles:
 - climate change
 - net zero
 
-Only include items published or clearly updated within the most recent 48 hours. If the page has no reliable date, do not use it unless the user explicitly confirms it.
+Only include items published or clearly updated within the most recent 72 hours. If the page has no reliable date, do not use it unless the user explicitly confirms it.
 
 ## Workflow
 
@@ -51,7 +51,7 @@ Only include items published or clearly updated within the most recent 48 hours.
 2. Collect candidate news from the target sources. Save URLs, titles, dates, source names, and extracted evidence snippets to `candidates.json`.
 3. Verify every candidate by opening the original page and checking:
   - title contains at least one trigger keyword;
-  - publication/update time is within 48 hours;
+  - publication/update time is within 72 hours;
   - page content supports the policy interpretation;
   - data and document numbers are present in the source before use.
 4. Compare against previous articles in `outputs/carbon-policy-wechat/`. Avoid reusing the same news angle, examples, quoted paragraphs, or policy framing from the immediately previous article.
@@ -73,7 +73,7 @@ Only include items published or clearly updated within the most recent 48 hours.
 - Do not overuse bullet lists; use them only where they improve readability.
 - Use fresh framing compared with the last generated article.
 - Never cite unsourced statistics or invented policy document numbers.
-- If no qualified news exists in the last 48 hours, report that no article was generated and keep the log.
+- If no qualified news exists in the last 72 hours, report that no article was generated and keep the log.
 
 ## Output Layout
 

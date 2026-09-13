@@ -27,7 +27,7 @@ def init_run(_: argparse.Namespace) -> None:
         json.dumps(
             {
                 "created_at": datetime.now().isoformat(timespec="seconds"),
-                "rule": "Only verified news from the most recent 48 hours may be used.",
+                "rule": "Only verified news from the most recent 72 hours may be used.",
                 "candidates": [],
             },
             ensure_ascii=False,

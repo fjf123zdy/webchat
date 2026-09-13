@@ -1,0 +1,126 @@
+{
+  "created_at": "2026-09-13T09:22:07",
+  "rule": "Only verified news from the most recent 72 hours may be used.",
+  "window": {
+    "start_utc": "2026-09-10T09:22:00Z",
+    "end_utc": "2026-09-13T09:22:00Z"
+  },
+  "candidates": [
+    {
+      "title": "Introductory remarks by Commissioner Hoekstra during an exchange of views with the European Parliament's Committee on the Environment, Climate and Food Safety (ENVI)",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_1844",
+      "source": "European Commission",
+      "date": "2026-09-10",
+      "publishDate": "2026-09-10T17:31:53+02:00",
+      "ref": "SPEECH/26/1844",
+      "verified": true,
+      "include": true,
+      "reason": "72小时窗口内、欧盟委员会官方讲话；政策标签 Climate action；面向欧洲议会气候相关委员会，正文为ETS改革、免费配额、工业脱碳与负排放。标题含 Climate（委员会正式名称），作本轮主源。",
+      "evidence_snippet": "It is therefore of importance to bring together these three aspects of climate, competitiveness and independence. And that is exactly where the review of the ETS comes in."
+    },
+    {
+      "title": "生态环境部党组书记孙金龙赴黑龙江省调研生态环境保护工作",
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202609/t20260911_1165984.shtml",
+      "source": "生态环境部",
+      "date": "2026-09-11",
+      "verified": true,
+      "include": false,
+      "reason": "标题不含触发词；正文有“碳达峰”“减污降碳”，非正式气候规章。",
+      "evidence_snippet": "促进企业绿色发展是持续改善生态环境质量、积极稳妥推进和实现碳达峰的重要举措。"
+    },
+    {
+      "title": "生态环境部党组召开会议",
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202609/t20260911_1165985.shtml",
+      "source": "生态环境部",
+      "date": "2026-09-11",
+      "verified": true,
+      "include": false,
+      "reason": "标题无触发词。"
+    },
+    {
+      "title": "生态环境部一周要闻（9.6—9.12）",
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202609/t20260913_1165990.shtml",
+      "source": "生态环境部",
+      "date": "2026-09-13",
+      "verified": true,
+      "include": false,
+      "reason": "标题无触发词；汇编稿。"
+    },
+    {
+      "title": "2026年9月11日国家对成品油价格实施调控",
+      "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260911_1407564.html",
+      "source": "国家发展改革委",
+      "date": "2026-09-11",
+      "verified": true,
+      "include": false,
+      "reason": "无涉碳触发词。"
+    },
+    {
+      "title": "周海兵副主任会见秘鲁能矿部长新野",
+      "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260911_1407585.html",
+      "source": "国家发展改革委",
+      "date": "2026-09-11",
+      "verified": true,
+      "include": false,
+      "reason": "外事会见，无涉碳触发词。"
+    },
+    {
+      "title": "拥抱“十五五” 共谋新发展 “国家发展改革委与美在华跨国企业高层圆桌会”在京举行",
+      "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260910_1407529.html",
+      "source": "国家发展改革委",
+      "date": "2026-09-10",
+      "verified": true,
+      "include": false,
+      "reason": "72小时内，但标题与可见正文无涉碳触发词。"
+    },
+    {
+      "title": "关于重要工业品低价无序竞争成本核算有关事项的通知",
+      "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202609/t20260910_1407525.html",
+      "source": "国家发展改革委",
+      "date": "2026-09-10",
+      "verified": true,
+      "include": false,
+      "reason": "无涉碳触发词。"
+    },
+    {
+      "title": "Graphic Designer in the IPCC Working Group I Technical Support Unit",
+      "url": "https://www.ipcc.ch/2026/09/11/graphic-designer-ipcc-wg1-tsu/",
+      "source": "IPCC",
+      "date": "2026-09-11",
+      "verified": true,
+      "include": false,
+      "reason": "岗位招聘，非政策新闻。"
+    },
+    {
+      "title": "UN Climate Chief: “the climate crisis is now a continent-wide economic security emergency”",
+      "url": "https://unfccc.int/news/un-climate-chief-the-climate-crisis-is-now-a-continent-wide-economic-security-emergency",
+      "source": "UNFCCC",
+      "date": "2026-09-10",
+      "verified": false,
+      "include": false,
+      "reason": "检索可见9月10日新闻标题，但原站返回Incapsula拦截页，无法核验全文，按技能排除，不写入正文。"
+    },
+    {
+      "title": "IWMI and IPCC to hold a Co-sponsored Expert Meeting to advance the science of water in climate change",
+      "url": "https://www.ipcc.ch/2026/09/08/iwmi-and-ipcc-to-hold-a-co-sponsored-expert-meeting-to-advance-the-science-of-water-in-climate-change/",
+      "source": "IPCC",
+      "date": "2026-09-08",
+      "verified": true,
+      "include": false,
+      "reason": "标题含 climate change，但发布于9月8日，仍超出72小时窗口。"
+    },
+    {
+      "title": "关于印发《全国碳排放权交易市场2025、2026年度发电行业以及2026年度钢铁、水泥、铝冶炼行业配额总量和分配方案》的通知",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202609/t20260903_1165029.html",
+      "source": "生态环境部",
+      "date": "2026-09-02",
+      "verified": true,
+      "include": false,
+      "reason": "超出72小时，且上轮已解读。"
+    }
+  ],
+  "qualified_for_article": [
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_1844"
+  ],
+  "article_generated": true
+}
