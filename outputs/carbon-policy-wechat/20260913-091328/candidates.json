@@ -1,0 +1,104 @@
+{
+  "created_at": "2026-09-13T09:18:01",
+  "window": {
+    "start_utc": "2026-09-11T09:13:00Z",
+    "end_utc": "2026-09-13T09:13:00Z",
+    "rule": "Only verified news from the most recent 48 hours may be used."
+  },
+  "candidates": [
+    {
+      "title": "生态环境部党组书记孙金龙赴黑龙江省调研生态环境保护工作",
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202609/t20260911_1165984.shtml",
+      "source": "生态环境部",
+      "date": "2026-09-11",
+      "verified": true,
+      "include": false,
+      "reason": "标题不含触发词（双碳/温室气体/碳达峰/碳中和/碳足迹/气候变化/零碳等）；正文虽有“碳达峰”“减污降碳”，按标题规则排除。非正式气候规章文件，不适用既往国环规气候例外。",
+      "evidence_snippet": "促进企业绿色发展是持续改善生态环境质量、积极稳妥推进和实现碳达峰的重要举措。"
+    },
+    {
+      "title": "生态环境部党组召开会议",
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202609/t20260911_1165985.shtml",
+      "source": "生态环境部",
+      "date": "2026-09-11",
+      "verified": true,
+      "include": false,
+      "reason": "标题无触发词；页面“气候变化”仅出现在下属单位名称页脚，非政策正文。"
+    },
+    {
+      "title": "生态环境部一周要闻（9.6—9.12）",
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202609/t20260913_1165990.shtml",
+      "source": "生态环境部",
+      "date": "2026-09-13",
+      "verified": true,
+      "include": false,
+      "reason": "标题无触发词；非独立政策解读素材。"
+    },
+    {
+      "title": "2026年9月11日国家对成品油价格实施调控",
+      "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260911_1407564.html",
+      "source": "国家发展改革委",
+      "date": "2026-09-11",
+      "verified": true,
+      "include": false,
+      "reason": "48小时内稿件，但标题与正文均无涉碳触发词。"
+    },
+    {
+      "title": "周海兵副主任会见秘鲁能矿部长新野",
+      "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260911_1407585.html",
+      "source": "国家发展改革委",
+      "date": "2026-09-11",
+      "verified": true,
+      "include": false,
+      "reason": "外事会见稿，无涉碳触发词。"
+    },
+    {
+      "title": "Graphic Designer in the IPCC Working Group I Technical Support Unit",
+      "url": "https://www.ipcc.ch/2026/09/11/graphic-designer-ipcc-wg1-tsu/",
+      "source": "IPCC",
+      "date": "2026-09-11",
+      "verified": true,
+      "include": false,
+      "reason": "岗位招聘信息，非政策新闻；标题无独立气候政策触发语义。"
+    },
+    {
+      "title": "关于印发《全国碳排放权交易市场2025、2026年度发电行业以及2026年度钢铁、水泥、铝冶炼行业配额总量和分配方案》的通知",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202609/t20260903_1165029.html",
+      "source": "生态环境部",
+      "date": "2026-09-02",
+      "verified": true,
+      "include": false,
+      "reason": "生成日期2026-09-02，超出最近48小时窗口；且上一轮文章已解读，避免重复角度。"
+    },
+    {
+      "title": "IWMI and IPCC to hold a Co-sponsored Expert Meeting to advance the science of water in climate change",
+      "url": "https://www.ipcc.ch/2026/09/08/iwmi-and-ipcc-to-hold-a-co-sponsored-expert-meeting-to-advance-the-science-of-water-in-climate-change/",
+      "source": "IPCC",
+      "date": "2026-09-08",
+      "verified": true,
+      "include": false,
+      "reason": "发布于9月8日，超出48小时窗口。"
+    },
+    {
+      "title": "关于开展重点行业节能降碳改造攻坚三年行动的通知",
+      "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202606/t20260615_1405854.html",
+      "source": "国家发展改革委",
+      "date": "2026-06-15",
+      "verified": true,
+      "include": false,
+      "reason": "远超48小时窗口。"
+    },
+    {
+      "title": "积极参与和引领全球气候治理（治理之道）",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202609/11/content_30180447.html",
+      "source": "人民日报（非目标官方源清单）",
+      "date": "2026-09-11",
+      "verified": true,
+      "include": false,
+      "reason": "非技能指定官方源；标题为“气候治理”而非触发词“气候变化”；属评论专栏，不作主源。"
+    }
+  ],
+  "qualified_for_article": [],
+  "article_generated": false,
+  "note": "No qualified official carbon/climate policy news within the most recent 48 hours after title-keyword and date verification."
+}
