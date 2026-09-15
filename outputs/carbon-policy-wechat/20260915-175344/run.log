@@ -1,0 +1,14 @@
+[2026-09-15T17:53:44] Initialized run folder.
+[2026-09-15T17:58:12] Exported DOCX: article-01.docx
+[2026-09-15T17:58:19] Window applied: 72 hours (2026-09-12 17:53 UTC to 2026-09-15 17:53 UTC), per automation memory.
+[2026-09-15T17:58:19] FAIL DNS: https://www.mnr.gov.cn/dt/ywbb/
+[2026-09-15T17:58:19] FAIL 404: https://www.mot.gov.cn/jiaotongyaowen/; MOT homepage checked, no trigger-keyword titles in window.
+[2026-09-15T17:58:19] FAIL empty/blocked: https://unfccc.int/news (212 bytes); not cited.
+[2026-09-15T17:58:19] FAIL empty: https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/
+[2026-09-15T17:58:19] Checked MEE weekly news 2026-09-13: in window, no trigger keyword, biodiversity/party items; excluded.
+[2026-09-15T17:58:19] Checked NDRC 2026-09-15 SME symposium: no trigger keyword; excluded.
+[2026-09-15T17:58:19] Checked Energy Regulation Academy 2026-09-15: no trigger keyword; excluded.
+[2026-09-15T17:58:19] Verified Climate Action news 2026-09-15 on EU ETS SAF support; OJ Decision C/2026/4894 published 15.9.2026.
+[2026-09-15T17:58:19] Title-keyword exception: primary EU Climate Action ETS instrument; Decision legal basis is greenhouse gas ETS Directive 2003/87/EC.
+[2026-09-15T17:58:19] Avoided previous angles: domestic ETS quota 国环规气候〔2026〕1号; Hoekstra ENVI SPEECH/26/1844 investment-engine framing; June 美丽中国/低碳日.
+[2026-09-15T17:58:19] Article body Chinese character count: 1568. Exported article-01.docx.

@@ -1,0 +1,75 @@
+{
+  "created_at": "2026-09-15T17:53:44+00:00",
+  "window_hours": 72,
+  "window_start_utc": "2026-09-12T17:53:44+00:00",
+  "window_end_utc": "2026-09-15T17:53:44+00:00",
+  "rule": "Only verified news from the most recent 72 hours may be used. Title must contain a trigger keyword, with the established exception for primary climate-policy instruments (MEE 国环规气候; EU Commission Climate Action ETS decisions/news).",
+  "candidates": [
+    {
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/over-eur400-million-eu-ets-support-given-airlines-using-sustainable-aviation-fuels-2025-2026-09-15_en",
+      "title": "Over €400 million in EU ETS support given to airlines for using sustainable aviation fuels in 2025",
+      "date": "2026-09-15",
+      "source": "European Commission, Directorate-General for Climate Action",
+      "kw_in_title": false,
+      "exception": "Primary Climate Action ETS instrument published within window; paired OJ Decision cites Directive 2003/87/EC on greenhouse gas emission allowance trading.",
+      "include": true,
+      "snippet": "On 8 September 2026, the Commission adopted a new Decision allocating EU Emissions Trading System (ETS) allowances to airlines for using sustainable aviation fuels (SAF) in 2025. Under this decision, EU ETS support for SAF uptake in 2025 amounts to about 5.2 million ETS allowances, worth approximately €430 million and distributed among 130 operators. ... The total amount of SAF claimed in 2025 was over 530 000 tonnes, consisting of biofuels and advanced biofuels, which contributed to about 1.7 million tonnes of CO2 abatement. Taken together, the ETS incentive for use of SAF in 2025 amounts to around €565 million (€430 million from ETS allowances and €135 million from ETS zero rating of sustainable fuels)."
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202604894",
+      "title": "Commission Decision of 8 September 2026 on instructing the central administrator to enter changes to the national aviation allocation tables of Member States into the Union Registry to account for the use of eligible aviation fuels in the years 2024 and 2025 (C/2026/4894)",
+      "date": "2026-09-15",
+      "source": "Official Journal of the European Union",
+      "kw_in_title": false,
+      "publication_note": "OJ C, C/2026/4894, 15.9.2026. Decision adopted 8.9.2026; legally published 15.9.2026. Legal basis is Directive 2003/87/EC establishing a system for greenhouse gas emission allowance trading.",
+      "include": true,
+      "snippet": "To support the transition from the use of fossil fuels and incentivise climate action in commercial air transport, Directive (EU) 2023/958 introduced an additional support under the EU ETS by reserving a maximum of 20 million allowances ... from 1 January 2024 until 31 December 2030. ... Slovenia notified no demand. ... Done at Brussels, 8 September 2026. Wopke HOEKSTRA."
+    },
+    {
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202609/t20260913_1165990.shtml",
+      "title": "生态环境部一周要闻（9.6—9.12）",
+      "date": "2026-09-13",
+      "source": "生态环境部",
+      "kw_in_title": false,
+      "include": false,
+      "reason": "In window, but title has no trigger keyword; items are party meeting, Heilongjiang inspection, Kunming-Montreal biodiversity dialogue.",
+      "snippet": "1.生态环境部党组召开会议 9月11日... 2.孙金龙赴黑龙江省调研... 3.黄润秋出席“昆蒙框架”实施进展全球审查昆明对话会"
+    },
+    {
+      "url": "https://energy.ec.europa.eu/news/commission-launches-energy-regulation-academy-support-public-officials-implement-eu-energy-measures-2026-09-15_en",
+      "title": "Commission launches Energy Regulation Academy to support public officials to implement EU energy measures",
+      "date": "2026-09-15",
+      "source": "European Commission, Directorate-General for Energy",
+      "kw_in_title": false,
+      "include": false,
+      "reason": "In window, but title has no trigger keyword; energy-market implementation training, not a carbon/climate policy instrument."
+    },
+    {
+      "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260915_1407645.html",
+      "title": "郑栅洁主任主持召开民营企业座谈会 围绕优化发展环境、拓展投资空间听取意见建议",
+      "date": "2026-09-15",
+      "source": "国家发展改革委",
+      "kw_in_title": false,
+      "include": false,
+      "reason": "In window, title has no trigger keyword."
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://www.mnr.gov.cn/dt/ywbb/",
+      "error": "Temporary failure in name resolution"
+    },
+    {
+      "url": "https://www.mot.gov.cn/jiaotongyaowen/",
+      "error": "HTTP 404; homepage checked instead, no carbon-keyword titles on 2026-09-12 to 2026-09-15"
+    },
+    {
+      "url": "https://unfccc.int/news",
+      "error": "Returned 212-byte empty/blocked page; original HTML not usable"
+    },
+    {
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/",
+      "error": "Empty 3-byte response"
+    }
+  ]
+}
