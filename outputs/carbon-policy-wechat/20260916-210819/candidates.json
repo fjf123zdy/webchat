@@ -1,0 +1,126 @@
+{
+  "created_at": "2026-09-16T21:08:19",
+  "window_hours": 72,
+  "start": "2026-09-13T21:08:19",
+  "end": "2026-09-16T21:08:19",
+  "note": "Skill file still says 48 hours; automation memory uses 72 hours. Primary items below also fall inside 48 hours.",
+  "candidates": [
+    {
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202609/t20260916_1166544.shtml",
+      "title": "2026年中国碳市场大会在武汉举行",
+      "date": "2026-09-16",
+      "source_name": "生态环境部",
+      "kw_in_title": false,
+      "keyword_exception": "MEE primary climate-policy news; body contains 气候变化、碳达峰碳中和、双碳、零碳工厂/零碳园区",
+      "verified": true,
+      "used_in_article": true,
+      "snippet": "9月15日，2026年中国碳市场大会在湖北省武汉市举行。……中国碳市场启动五年来，“四梁八柱”制度体系基本建成……加快建设更加有效、更有活力、更具国际影响力的碳市场……会上还发布了《全国碳市场发展报告（2026）》。本次大会……以“激发碳市场效能 推动全面绿色转型”为主题。"
+    },
+    {
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202609/t20260916_1166633.shtml",
+      "title": "纪念《〈关于消耗臭氧层物质的蒙特利尔议定书〉基加利修正案》通过十周年暨2026年国际保护臭氧层日纪念大会成功召开",
+      "date": "2026-09-16",
+      "source_name": "生态环境部",
+      "kw_in_title": false,
+      "keyword_exception": "MEE primary climate-policy news; body contains 非二氧化碳温室气体、气候变化",
+      "verified": true,
+      "used_in_article": true,
+      "snippet": "《基加利修正案》将非二氧化碳温室气体氢氟碳化物纳入……管控范围……预计到本世纪末将避免0.5℃的全球升温……氢氟碳化物生产和使用总量已累计比国家履约目标分别减少11.85亿吨和7.59亿吨二氧化碳当量以上。"
+    },
+    {
+      "url": "https://www.mee.gov.cn/ywdt/spxw/202609/t20260916_1166561.shtml",
+      "title": "视频 | 前8个月我国碳排放权交易市场累计成交近10亿吨（央视《新闻联播》）",
+      "date": "2026-09-16",
+      "source_name": "生态环境部转载央视《新闻联播》",
+      "kw_in_title": false,
+      "verified": true,
+      "used_in_article": true,
+      "used_with_limit": "Page is video-only; only the official title figure is used, no extra transcript statistics.",
+      "snippet": "标题本身写明：前8个月我国碳排放权交易市场累计成交近10亿吨。正文无文字稿。"
+    },
+    {
+      "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202609/t20260916_4224350.html",
+      "title": "全球可持续交通高峰论坛（2026）即将在京举办",
+      "date": "2026-09-16",
+      "source_name": "交通运输部",
+      "kw_in_title": false,
+      "verified": true,
+      "used_in_article": false,
+      "reason": "Upcoming forum preview; title lacks trigger keywords; would dilute the Wuhan dual-track climate-policy angle."
+    },
+    {
+      "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202609/t20260916_4224355.html",
+      "title": "坚定不移走好可持续交通发展之路",
+      "date": "2026-09-16",
+      "source_name": "交通运输部转载人民日报",
+      "kw_in_title": false,
+      "verified": true,
+      "used_in_article": false,
+      "reason": "Commentary reprint; not a new policy instrument; body mentions 气候变化 and 零碳运输走廊 but is not the lead story."
+    },
+    {
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/over-eur400-million-eu-ets-support-given-airlines-using-sustainable-aviation-fuels-2025-2026-09-15_en",
+      "title": "Over €400 million in EU ETS support given to airlines for using sustainable aviation fuels in 2025",
+      "date": "2026-09-15",
+      "source_name": "European Commission Climate Action",
+      "kw_in_title": false,
+      "verified": true,
+      "used_in_article": false,
+      "reason": "Previous run 20260915-175344 already used this SAF aviation subsidy angle; do not reuse."
+    },
+    {
+      "url": "https://www.ndrc.gov.cn/",
+      "title": "国家发展改革委近72小时检索",
+      "date": null,
+      "source_name": "国家发展改革委",
+      "verified": false,
+      "used_in_article": false,
+      "reason": "No carbon-keyword item with a reliable date inside the 72-hour window."
+    },
+    {
+      "url": "https://www.miit.gov.cn/",
+      "title": "工业和信息化部近72小时检索",
+      "date": null,
+      "source_name": "工业和信息化部",
+      "verified": false,
+      "used_in_article": false,
+      "reason": "Returned older 2026 planning/notice pages (industrial green plan, energy-efficiency leader deadline), not new dated news inside the window."
+    },
+    {
+      "url": "https://www.mnr.gov.cn/",
+      "title": "自然资源部近72小时检索",
+      "date": null,
+      "source_name": "自然资源部",
+      "verified": false,
+      "used_in_article": false,
+      "reason": "No verified carbon-keyword item with a reliable date inside the window."
+    },
+    {
+      "url": "https://www.gov.cn/",
+      "title": "中国政府网近72小时检索",
+      "date": null,
+      "source_name": "中国政府网",
+      "verified": false,
+      "used_in_article": false,
+      "reason": "No distinct original gov.cn carbon-policy page verified inside the window; MEE originals used instead."
+    },
+    {
+      "url": "https://www.ipcc.ch/2026/09/02/iwmi-ipcc-co-sponsored-expert-meeting/",
+      "title": "IWMI and IPCC to hold a Co-sponsored Expert Meeting to advance the science of water in climate change",
+      "date": "2026-09-02",
+      "source_name": "IPCC",
+      "verified": true,
+      "used_in_article": false,
+      "reason": "Publication date 2026-09-02 is outside the 72-hour window."
+    },
+    {
+      "url": "https://unfccc.int/news/un-climate-chief-the-climate-crisis-is-now-a-continent-wide-economic-security-emergency",
+      "title": "UN Climate Chief: “the climate crisis is now a continent-wide economic security emergency”",
+      "date": "2026-09-10",
+      "source_name": "UNFCCC",
+      "verified": false,
+      "used_in_article": false,
+      "reason": "Date is outside the window; unfccc.int often blocked in this environment and original HTML was not independently opened this run."
+    }
+  ]
+}

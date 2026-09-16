@@ -1,0 +1,13 @@
+[2026-09-16T21:08:19] Initialized run folder.
+[2026-09-16T21:09:30] Exported DOCX: article-01.docx
+[2026-09-16T21:09:54] Exported DOCX: article-01.docx
+[2026-09-16T21:10:21] Exported DOCX: article-01.docx
+[2026-09-16T21:10:40] Window: 72h per automation memory (also within 48h skill rule).
+[2026-09-16T21:10:40] Verified MEE Wuhan carbon market conference 2026-09-16 (event 2026-09-15).
+[2026-09-16T21:10:40] Verified MEE Kigali Amendment 10th anniversary / Ozone Day meeting 2026-09-16.
+[2026-09-16T21:10:40] Verified MEE CCTV video page 2026-09-16; used title figure only (no transcript).
+[2026-09-16T21:10:40] Excluded EU Climate Action SAF news 2026-09-15: reused by previous run 20260915-175344.
+[2026-09-16T21:10:40] Excluded MOT forum preview and People Daily reprint: keyword/lead-story mismatch.
+[2026-09-16T21:10:40] NDRC/MIIT/MNR/gov.cn/IPCC/UNFCCC: no additional verified in-window originals used.
+[2026-09-16T21:10:40] Drafted article-01.md (~1695 Chinese characters) with dual-track framing: market efficacy + non-CO2 HFCs.
+[2026-09-16T21:10:40] Check-article OK; exported article-01.docx.
