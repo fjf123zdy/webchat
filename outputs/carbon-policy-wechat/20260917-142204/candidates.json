@@ -1,0 +1,124 @@
+{
+  "created_at": "2026-09-17T14:22:04",
+  "window_hours": 72,
+  "start": "2026-09-14T14:22:04",
+  "rule": "Only verified news from the most recent 72 hours may be used. Do not fabricate titles, dates, document numbers, or statistics.",
+  "previous_article_avoid": [
+    "20260916 dual-track carbon market efficacy vs non-CO2 HFCs / Kigali",
+    "20260915 EU ETS SAF aviation price-gap filler",
+    "20260913 EU ETS as investment engine"
+  ],
+  "candidates": [
+    {
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_1868",
+      "title": "2026 State of the Union Address by President von der Leyen",
+      "date": "2026-09-16",
+      "source": "European Commission Press Corner SPEECH/26/1868",
+      "kw_in_title": false,
+      "qualify_reason": "Primary EU Commission speech published 2026-09-16; climate change is named as a tipping point and a dedicated policy chapter. Used under the established exception for official EU Commission climate-policy source text, corroborated by the audiovisual climate chapter titled on Climate.",
+      "used_in_article": true,
+      "snippet": "Our future prosperity and security will greatly depend on how we manage the tipping points of our time: climate change and AI. On climate change, this summer was the summer of truth. ... 660 000 hectares burnt ... 12 million tonnes of crops lost. ... More than 35 000 additional deaths during the heatwaves. ... Europe is warming at double the global rate. ... Climate Insurance Alliance. ... European Heatwave Plan. ... European Water initiative. ... European Firefighting Fleet."
+    },
+    {
+      "url": "https://audiovisual.ec.europa.eu/en/media/video/I-293058",
+      "title": "Statement by Ursula von der LEYEN, President of the European Commission, on Climate",
+      "date": "2026-09-16",
+      "source": "European Commission Audiovisual Service",
+      "kw_in_title": true,
+      "keyword_matched": "Climate (official climate chapter of SOTEU 2026)",
+      "used_in_article": true,
+      "snippet": "On climate change, this summer was the summer of truth. ... We will present a new framework for climate resilience next month. It will identify 100 of the most vulnerable territories in Europe. ... climate insurance alliance. ... European heatwave plan. ... European water initiative. ... future European firefighting fleet."
+    },
+    {
+      "url": "https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/2026-state-union-address-president-von-der-leyen-2026-09-16_en",
+      "title": "2026 State of the Union Address by President von der Leyen",
+      "date": "2026-09-16",
+      "source": "European Commission Representation in Luxembourg",
+      "kw_in_title": false,
+      "used_in_article": false,
+      "note": "Full readable mirror of SPEECH/26/1868; verified same climate passages. Canonical citation is Press Corner.",
+      "snippet": "On climate change, this summer was the summer of truth. Almost no part of our continent was spared."
+    },
+    {
+      "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202609/t20260916_4224355.html",
+      "title": "坚定不移走好可持续交通发展之路",
+      "date": "2026-09-16",
+      "source": "中华人民共和国交通运输部（转载人民日报）",
+      "kw_in_title": false,
+      "body_keywords": ["气候变化", "零碳", "绿色低碳"],
+      "used_in_article": true,
+      "qualify_reason": "Official MOT page dated 2026-09-16; body contains 气候变化 and 零碳运输走廊. Used as supporting China-side contrast, not as the lead item.",
+      "snippet": "绿色出行体系加快构建，低碳交通工具加快应用，新能源汽车保有量占全球一半以上，为应对全球气候变化贡献了中国交通力量。... 建设零碳运输走廊，推进交通运输全面绿色低碳转型。积极推动国际绿色航运走廊合作发展，共建全球零碳燃料加注网络，加快形成国内可持续燃料认证体系。"
+    },
+    {
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202609/t20260916_1166544.shtml",
+      "title": "2026年中国碳市场大会在武汉举行",
+      "date": "2026-09-16",
+      "source": "生态环境部",
+      "kw_in_title": false,
+      "used_in_article": false,
+      "exclude_reason": "Immediately previous run already used this news and the dual-track efficacy framing. Do not reuse."
+    },
+    {
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202609/t20260916_1166633.shtml",
+      "title": "纪念《〈关于消耗臭氧层物质的蒙特利尔议定书〉基加利修正案》通过十周年暨2026年国际保护臭氧层日纪念大会成功召开",
+      "date": "2026-09-16",
+      "source": "生态环境部大气环境司",
+      "kw_in_title": false,
+      "used_in_article": false,
+      "exclude_reason": "Immediately previous run already used the Kigali/non-CO2 HFCs angle."
+    },
+    {
+      "url": "https://www.mee.gov.cn/ywdt/spxw/202609/t20260917_1166705.shtml",
+      "title": "视频 | 中国超额完成《基加利修正案》阶段履约目标（央视《新闻联播》）",
+      "date": "2026-09-17",
+      "source": "生态环境部视频新闻 / 央视《新闻联播》",
+      "kw_in_title": false,
+      "used_in_article": false,
+      "exclude_reason": "Video page has title only, no transcript. Same Kigali angle as previous run. Do not invent numbers from the video."
+    },
+    {
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202609/t20260917_1166719.shtml",
+      "title": "生态环境部部长黄润秋赴湖北省调研生态环境保护工作",
+      "date": "2026-09-17",
+      "source": "生态环境部",
+      "kw_in_title": false,
+      "used_in_article": false,
+      "exclude_reason": "Honghu water ecology / black-odorous water survey. Title and body lack trigger keywords; not a climate-policy instrument."
+    },
+    {
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/over-eur400-million-eu-ets-support-given-airlines-using-sustainable-aviation-fuels-2025-2026-09-15_en",
+      "title": "Over €400 million in EU ETS support given to airlines for using sustainable aviation fuels in 2025",
+      "date": "2026-09-15",
+      "source": "DG CLIMA",
+      "kw_in_title": false,
+      "used_in_article": false,
+      "exclude_reason": "Used in 20260915 article (SAF aviation subsidy angle)."
+    },
+    {
+      "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260917_1407697.html",
+      "title": "郑栅洁主任会见印尼国家经济委员会主席卢胡特",
+      "date": "2026-09-17",
+      "source": "国家发展改革委",
+      "kw_in_title": false,
+      "used_in_article": false,
+      "exclude_reason": "Bilateral economic meeting; no carbon/climate keywords in title or verified body."
+    },
+    {
+      "url": "https://unfccc.int/news",
+      "title": "UNFCCC news listing",
+      "date": null,
+      "source": "UNFCCC",
+      "used_in_article": false,
+      "exclude_reason": "Index returned empty/Incapsula-blocked content; cannot verify original HTML."
+    },
+    {
+      "url": "https://www.ipcc.ch/news/",
+      "title": "IPCC news listing",
+      "date": "2026-09",
+      "source": "IPCC",
+      "used_in_article": false,
+      "exclude_reason": "Latest dated items are Sep 4 (Secretary appointment) and Sep 8 (IWMI water meeting), outside the 72-hour window. Graphic designer vacancy has month only, no reliable day."
+    }
+  ]
+}
