@@ -1,0 +1,15 @@
+[2026-09-17T14:22:04] Initialized run folder.
+[2026-09-17T14:23:00] Applied 72-hour window per automation memory (2026-09-14 14:22 UTC to 2026-09-17 14:22 UTC). SKILL.md still prints 48h; this run followed the 72h rule already used in recent outputs.
+[2026-09-17T14:24:00] FAIL fetch timeout or empty: https://unfccc.int/news (blocked/empty HTML). Not cited.
+[2026-09-17T14:24:30] FAIL fetch timeout: https://www.mot.gov.cn/jiaotongyaowen/ listing; later succeeded on the 2026-09-16 article URL via python.
+[2026-09-17T14:25:00] FAIL fetch timeout: https://www.mnr.gov.cn/dt/ywbb/
+[2026-09-17T14:25:20] FAIL WebFetch 404: guessed IPCC IWMI URL. Listing confirms Sep 8 item is outside window.
+[2026-09-17T14:26:00] Verified MEE 2026-09-16 carbon market conference and Kigali meeting: excluded to avoid repeating the immediately previous dual-track article.
+[2026-09-17T14:26:20] Verified MEE 2026-09-17 Honghu survey: no trigger keyword; excluded.
+[2026-09-17T14:26:30] Verified MEE 2026-09-17 CCTV video on Kigali: title only, no transcript; excluded.
+[2026-09-17T14:27:00] Verified EU CLIMA 2026-09-15 SAF news: used on 20260915; excluded.
+[2026-09-17T14:27:40] Verified SPEECH/26/1868 (publishDate 2026-09-16T18:29:04+02:00) via Press Corner API and audiovisual climate chapter dated 16/09/2026. Selected as lead source with adaptation/insurance/heatwave/water/firefighting angle.
+[2026-09-17T14:28:20] Verified MOT 2026-09-16 sustainable transport article (body contains 气候变化 / 零碳运输走廊). Used as supporting China-side contrast.
+[2026-09-17T14:29:19] Exported DOCX: article-01.docx
+[2026-09-17T14:30:40] check-article OK. Body Chinese character count ~1491 (target ~1500).
+[2026-09-17T14:31:00] Re-exported DOCX after modest expansion of interpretation/conclusion.
